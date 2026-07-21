@@ -1,0 +1,1149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>메디앤메디 | 치과 마케팅 종합 상품 — 견적·상담</title>
+<meta name="description" content="신규개원부터 GEO 홈페이지·영상·관리까지. 원하는 상품을 담아 견적을 확인하고 바로 상담을 신청하세요. 치과 전문 마케팅 파트너 메디앤메디.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="메디앤메디 | 치과 마케팅 종합 상품">
+<meta property="og:description" content="담고 → 견적 확인 → 상담 신청. 신규개원·홈페이지·영상·관리 한 페이지에서.">
+<meta name="robots" content="noindex"><!-- 공개(검색 노출) 시 이 줄 제거 -->
+<meta property="og:image" content="https://half1126-byte.github.io/mnm-suite/og-image.png"><!-- 배포 시 절대 URL(https://도메인/og-image.png)로 교체해야 카톡 미리보기에 뜹니다 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D1420'/%3E%3Cpath d='M14 46V18h7l11 16 11-16h7v28h-8V32l-10 14L22 32v14z' fill='%2339D1FF'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  /* chutes.ai 레퍼런스 이식: 초근접 블랙 캔버스 + 뉴트럴 보더 + 시안 액센트 유지 */
+  --bg:#05070C; --surface:#090D15; --card:#0C1119; --card2:#111827;
+  --line:#1B2331; --line-hi:#2A3646;
+  --text:#EDF2FA; --muted:#9AABC2; --dim:#75879F;
+  --accent:#39D1FF; --accent-deep:#18B4E6; --accent-soft:rgba(57,209,255,.1);
+  --blue:#5B9BFF; --violet:#8B5CF6; --gold:#E4B96B; --danger:#F2678A; --ok:#48D6A8;
+  --r-lg:18px; --r-md:14px; --nav-h:62px;
+  --ease:cubic-bezier(.32,.72,0,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:'Pretendard',-apple-system,BlinkMacSystemFont,system-ui,'Segoe UI','Malgun Gothic',sans-serif;
+  background:var(--bg);color:var(--text);word-break:keep-all;line-height:1.6;-webkit-tap-highlight-color:transparent;padding-bottom:150px}
+body::before{content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(60% 42% at 18% -6%,rgba(57,209,255,.09) 0%,rgba(139,92,246,.05) 45%,transparent 70%),
+    radial-gradient(70% 55% at 88% 100%,rgba(245,158,11,.05) 0%,rgba(91,155,255,.05) 35%,rgba(139,92,246,.04) 60%,transparent 85%),
+    radial-gradient(40% 30% at 70% 30%,rgba(57,209,255,.04),transparent 70%),
+    var(--bg)}
+img{max-width:100%}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,textarea,select{font-family:inherit}
+a{color:inherit;text-decoration:none}
+section{scroll-margin-top:calc(var(--nav-h) + 12px)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+
+.rv{opacity:0;transform:translateY(26px);filter:blur(7px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+.rv.in{opacity:1;transform:none;filter:blur(0)}
+.rv.d1{transition-delay:.08s}.rv.d2{transition-delay:.16s}.rv.d3{transition-delay:.24s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;filter:none;transition:none}}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:80;height:var(--nav-h);background:rgba(5,7,12,.72);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav-in{max-width:1140px;margin:0 auto;padding:0 20px;height:100%;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{font-weight:900;font-size:18px;letter-spacing:-.02em;display:flex;align-items:center;gap:9px}
+.logo .mark{width:27px;height:27px;border-radius:8px;background:var(--accent-soft);border:1px solid rgba(57,209,255,.35);display:inline-flex;align-items:center;justify-content:center;color:var(--accent);font-size:13px;font-weight:900}
+.nav-links{display:flex;gap:22px;font-size:13.5px;color:var(--muted);font-weight:600}
+.nav-links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:700;border-radius:999px;transition:transform .3s var(--ease),background .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease),box-shadow .3s var(--ease);white-space:nowrap}
+.btn:active{transform:scale(.96)}
+.btn-accent{background:var(--accent);color:#03141C;padding:11px 20px;font-size:14px}
+.btn-accent:hover{background:#5CDBFF;box-shadow:0 6px 26px -8px rgba(57,209,255,.55)}
+.btn-ghost{border:1px solid var(--line-hi);color:var(--text);padding:11px 20px;font-size:14px;background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-lg{padding:15px 30px;font-size:15.5px}
+
+/* hero */
+.hero{padding:calc(var(--nav-h) + 66px) 0 60px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line-hi);background:rgba(255,255,255,.04);border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:700;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-bottom:24px}
+.badge .dot{width:6px;height:6px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(29px,5.2vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.22;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .sub{color:var(--muted);font-size:clamp(15px,2vw,18px);max-width:640px;margin:0 auto 30px;font-weight:500}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:26px}
+.stats{display:flex;justify-content:center;margin:0 auto;max-width:680px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.03);padding:16px 8px}
+.stat{flex:1;text-align:center;padding:0 6px}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat b{display:block;font-size:clamp(19px,3vw,26px);font-weight:900;color:var(--accent);letter-spacing:-.01em}
+.stat span{font-size:11.5px;color:var(--muted);font-weight:600}
+.stats-cap{font-size:11.5px;color:var(--dim);margin-top:8px;font-weight:600}
+
+/* section shell — chutes 리듬: 큰 여백 + 이어브라우 + 액센트 단어 */
+.sec{padding:104px 0}
+.sec-head{text-align:center;margin-bottom:52px}
+.sec-tag{display:block;font-size:11.5px;font-weight:700;letter-spacing:.22em;color:var(--dim);text-transform:uppercase;margin-bottom:14px}
+.sec-head h2{font-size:clamp(26px,3.8vw,40px);font-weight:700;letter-spacing:-.035em;line-height:1.22}
+.sec-head h2 em{font-style:normal;color:var(--accent)}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:15.5px}
+.step-line{color:var(--dim);font-size:12.5px;font-weight:700;margin-top:8px}
+.step-line b{color:var(--accent)}
+
+/* product card */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g-auto{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.pcard{background:radial-gradient(circle at 0 0,rgba(57,209,255,.07),transparent 42%),var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:22px;display:flex;flex-direction:column;gap:12px;position:relative;transition:border-color .35s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease)}
+.pcard:hover{border-color:var(--line-hi);transform:translateY(-3px)}
+.pcard.on{border-color:var(--accent);background:radial-gradient(circle at 0 0,rgba(57,209,255,.12),transparent 50%),var(--card);box-shadow:0 14px 40px -20px rgba(57,209,255,.45)}
+/* 마우스 추적 글로우 (chutes 시그니처) */
+.glow{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s var(--ease);background:radial-gradient(230px circle at var(--mx,50%) var(--my,50%),rgba(57,209,255,.09),transparent 65%)}
+.pcard:hover .glow,.prc:hover .glow,.hero-pkg:hover .glow{opacity:1}
+.pcard.best::before{content:'추천';position:absolute;top:-11px;left:20px;background:var(--blue);color:#04121F;font-size:11px;font-weight:900;padding:3px 11px;border-radius:999px}
+.pcard.on::after{content:'담김 ✓';position:absolute;top:-11px;right:16px;background:var(--accent);color:#04121F;font-size:11px;font-weight:900;padding:3px 11px;border-radius:999px}
+.pc-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.pcard h4{font-size:17.5px;font-weight:800;letter-spacing:-.01em}
+.form-tag{font-size:11px;font-weight:800;color:var(--muted);border:1px solid var(--line-hi);border-radius:6px;padding:2px 8px;white-space:nowrap}
+.pcard .desc{font-size:13.5px;color:var(--muted);flex:1}
+.pcard .note{font-size:11.5px;color:var(--gold);font-weight:700}
+.pc-price{display:flex;align-items:baseline;gap:5px;border-top:1px solid var(--line);padding-top:12px}
+.pc-price b{font-size:22px;font-weight:900;letter-spacing:-.01em}
+.pc-price .u{font-size:13px;color:var(--muted);font-weight:600}
+.pc-price .per{font-size:11.5px;color:var(--dim);margin-left:auto;font-weight:600}
+.pc-act{display:flex;align-items:center;gap:8px}
+.add-btn{flex:1;border:1px solid var(--line-hi);background:rgba(255,255,255,.03);color:var(--text);font-weight:800;font-size:13.5px;padding:10px;border-radius:11px;transition:all .15s}
+.add-btn:hover{border-color:var(--accent);color:var(--accent)}
+.pcard.on .add-btn{background:var(--accent);color:#04121F;border-color:var(--accent)}
+.counter{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.045);border:1px solid var(--line-hi);border-radius:11px;padding:3px}
+.pcard.on .counter{border-color:var(--accent)}
+.cbtn{width:32px;height:32px;border-radius:8px;font-size:17px;font-weight:900;display:flex;align-items:center;justify-content:center;color:var(--text);transition:filter .12s}
+.cbtn.minus{background:rgba(255,255,255,.06)}
+.cbtn.plus{background:var(--accent);color:#04121F}
+.cbtn:hover{filter:brightness(1.15)}
+.cbtn:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.cnum{min-width:34px;text-align:center;font-weight:900;font-size:15px}
+.opt-toggle{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--muted);background:rgba(255,255,255,.03);border:1px dashed var(--line-hi);border-radius:10px;padding:9px 11px;cursor:pointer;user-select:none}
+.opt-toggle input{accent-color:var(--accent);width:15px;height:15px}
+.opt-toggle .op{margin-left:auto;font-weight:800;color:var(--gold);font-size:12px}
+
+/* why-geo — AI 답변 전환 설득 (geoscore 서사, 바이올렛 보조 액센트) */
+.geo-flow{display:flex;align-items:stretch;gap:12px;margin-bottom:22px}
+.gf-step{flex:1;background:radial-gradient(circle at 50% 0,rgba(139,92,246,.06),transparent 60%),var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 20px;text-align:center}
+.gf-n{width:28px;height:28px;border-radius:50%;background:rgba(139,92,246,.16);border:1px solid rgba(139,92,246,.35);color:#B79CFF;font-weight:800;font-size:13px;display:inline-flex;align-items:center;justify-content:center;margin-bottom:12px}
+.gf-step h4{font-size:15.5px;font-weight:800;margin-bottom:6px}
+.gf-step p{font-size:12.5px;color:var(--muted)}
+.gf-arrow{align-self:center;color:var(--dim);font-weight:900;font-size:18px}
+.geo-demo{display:grid;grid-template-columns:1.05fr 1fr;gap:14px}
+.gd-chat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.gd-q{align-self:flex-end;background:var(--accent-soft);border:1px solid rgba(57,209,255,.3);border-radius:14px 14px 3px 14px;padding:11px 15px;font-size:13.5px;font-weight:600;max-width:86%}
+.gd-a{align-self:flex-start;background:rgba(139,92,246,.09);border:1px solid rgba(139,92,246,.3);border-radius:14px 14px 14px 3px;padding:14px 16px;font-size:13.5px;color:var(--muted);line-height:1.65;max-width:94%}
+.gd-a b{display:block;color:#B79CFF;font-size:11px;font-weight:800;letter-spacing:.1em;margin-bottom:6px}
+.gd-a u{color:var(--text);font-weight:700;text-decoration-color:var(--accent);text-underline-offset:3px}
+.gd-src{display:block;margin-top:9px;font-size:11.5px;color:var(--gold);font-weight:700}
+.gd-note{font-size:11px;color:var(--dim)}
+.gd-side{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:15px}
+.gd-side h4{font-size:16.5px;font-weight:800}
+.gd-side h4 b{color:#B79CFF}
+.gd-chips{display:flex;flex-wrap:wrap;gap:7px}
+.gd-chips span{font-size:12px;font-weight:600;color:var(--muted);border:1px solid var(--line-hi);border-radius:999px;padding:6px 13px;background:rgba(255,255,255,.02)}
+.gd-tie{font-size:13px;color:var(--muted)}
+.gd-tie b{color:var(--accent)}
+.gd-side .btn{align-self:flex-start;font-size:13.5px}
+.gd-cap{font-size:11.5px;color:var(--dim)}
+@media (max-width:900px){
+  .geo-flow{flex-direction:column}
+  .gf-arrow{transform:rotate(90deg)}
+  .geo-demo{grid-template-columns:1fr}
+  .gd-side .btn{align-self:stretch;text-align:center}
+}
+
+/* newopening highlight card */
+.hero-pkg{background:linear-gradient(135deg,rgba(57,209,255,.1),rgba(91,155,255,.05)),var(--card);border:1.5px solid rgba(57,209,255,.4);border-radius:24px;padding:32px;display:flex;gap:26px;align-items:center;flex-wrap:wrap}
+.hero-pkg .l{flex:1;min-width:260px}
+.hero-pkg h3{font-size:24px;font-weight:900;margin-bottom:8px}
+.hero-pkg h3 .tag{font-size:12px;font-weight:800;color:var(--accent);background:var(--accent-soft);border:1px solid rgba(57,209,255,.3);border-radius:999px;padding:3px 10px;margin-left:8px;vertical-align:middle}
+.hero-pkg p{color:var(--muted);font-size:14px;margin-bottom:14px}
+.hero-pkg ul{list-style:none;display:flex;flex-wrap:wrap;gap:7px}
+.hero-pkg li{font-size:12px;font-weight:700;color:var(--muted);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:999px;padding:5px 12px}
+.hero-pkg .hp-note{font-size:12px;color:var(--dim);margin-top:12px;font-weight:600}
+.hero-pkg .hp-note b{color:var(--accent)}
+.hero-pkg .l-links{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.hero-pkg .r{text-align:center}
+.hero-pkg .price{font-size:40px;font-weight:900;letter-spacing:-.02em;line-height:1}
+.hero-pkg .price small{font-size:15px;color:var(--muted);font-weight:600}
+.hero-pkg .vat{font-size:11.5px;color:var(--dim);margin:6px 0 16px;font-weight:600}
+
+/* osmu diagram */
+.osmu{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);padding:24px;margin-bottom:22px}
+.osmu h4{font-size:16px;font-weight:800;margin-bottom:16px;text-align:center}
+.osmu h4 b{color:var(--accent)}
+.osmu-flow{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.osmu-src{background:var(--accent-soft);border:1px solid rgba(57,209,255,.4);color:var(--accent);font-weight:800;font-size:13px;padding:12px 18px;border-radius:12px;text-align:center}
+.osmu-arrow{color:var(--dim);font-size:20px;font-weight:900}
+.osmu-chs{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.osmu-ch{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:10px;padding:9px 13px;font-size:12px;font-weight:700;text-align:center;min-width:120px}
+.osmu-ch b{display:block;color:var(--text);font-size:12.5px}
+.osmu-ch span{color:var(--dim);font-size:11px}
+
+/* mgmt pricing cards (chutes 스타일: 추천 카드 컬러 캡) */
+.prc{position:relative;background:radial-gradient(circle at 100% 0,rgba(57,209,255,.05),transparent 45%),var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:28px 26px;display:flex;flex-direction:column;gap:18px;transition:border-color .35s var(--ease),box-shadow .35s var(--ease),transform .35s var(--ease)}
+.prc:hover{border-color:var(--line-hi);transform:translateY(-3px)}
+.prc .cap{position:absolute;top:0;left:0;right:0;background:var(--accent);color:#03141C;font-size:12px;font-weight:800;letter-spacing:.02em;text-align:center;padding:8px;border-radius:calc(var(--r-lg) - 1px) calc(var(--r-lg) - 1px) 0 0}
+.prc.featured{border-color:rgba(57,209,255,.55);padding-top:60px;box-shadow:0 22px 60px -28px rgba(57,209,255,.4)}
+.prc.on{border-color:var(--accent);box-shadow:0 14px 44px -20px rgba(57,209,255,.5)}
+.prc.on::after{content:'담김 ✓';position:absolute;top:-11px;right:16px;background:var(--accent);color:#03141C;font-size:11px;font-weight:900;padding:3px 11px;border-radius:999px}
+.prc.featured.on::after{top:auto;bottom:-11px}
+.prc-head h3{font-size:20px;font-weight:800;letter-spacing:-.01em}
+.prc-head p{font-size:13px;color:var(--muted);margin-top:4px}
+.prc-price{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.prc-price b{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.prc-price span{font-size:12px;color:var(--dim);font-weight:600}
+.prc-list{list-style:none;display:flex;flex-direction:column;gap:10px;flex:1;font-size:13.5px;color:var(--muted)}
+.prc-list li{padding-left:22px;position:relative}
+.prc-list li::before{content:'✓';position:absolute;left:0;color:var(--accent);font-weight:900;font-size:12px}
+.prc .add-btn{border-radius:999px;padding:13px;font-size:14px}
+.prc.featured .add-btn{background:var(--accent);color:#03141C;border-color:var(--accent)}
+.m-only{display:none}
+.add-btn.on-radio{background:var(--accent);color:#03141C;border-color:var(--accent)}
+.btn-text{color:var(--muted);font-weight:700;padding:11px 6px;background:none;border:none}
+.btn-text:hover{color:var(--accent)}
+/* final cta */
+.final-cta{padding-bottom:120px}
+.final-box{position:relative;text-align:center;background:
+  radial-gradient(60% 80% at 50% 0,rgba(57,209,255,.1),transparent 70%),
+  radial-gradient(40% 60% at 85% 100%,rgba(139,92,246,.08),transparent 70%),var(--card);
+  border:1px solid var(--line-hi);border-radius:26px;padding:76px 30px}
+.final-box h2{font-size:clamp(26px,4vw,42px);font-weight:800;letter-spacing:-.03em;line-height:1.3;margin-bottom:16px}
+.final-box h2 em{font-style:normal;color:var(--accent)}
+.final-box p{color:var(--muted);font-size:15px;margin-bottom:30px}
+.final-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* faq */
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:17px 20px;font-weight:700;font-size:14.5px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .q{display:flex;gap:10px}
+.faq summary .q::before{content:'Q.';color:var(--accent);font-weight:900}
+.faq summary .chev{transition:transform .25s;color:var(--dim);flex-shrink:0}
+.faq details[open] .chev{transform:rotate(180deg)}
+.faq .a{padding:0 20px 17px 44px;color:var(--muted);font-size:13.5px}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:var(--surface);padding:34px 0 40px;font-size:13px;color:var(--dim)}
+.foot-in{max-width:1140px;margin:0 auto;padding:0 20px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:flex-start}
+.foot-brand{font-weight:900;font-size:16px;color:var(--muted);margin-bottom:8px}
+.wordmark{font-weight:800;font-size:11.5px;color:var(--dim);letter-spacing:.1em}
+.wordmark em{font-style:normal;color:var(--accent)}
+.foot-links button{color:var(--dim);font-size:13px;text-decoration:underline;text-underline-offset:3px}
+.foot-links button:hover{color:var(--muted)}
+
+/* bottom bar */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:90;background:rgba(5,8,13,.92);backdrop-filter:blur(18px);border-top:1px solid var(--line-hi);box-shadow:0 -14px 40px rgba(0,0,0,.5)}
+.bar-in{max-width:1140px;margin:0 auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.bar-tot{display:flex;gap:26px;align-items:center}
+.bar-tot .b{display:flex;flex-direction:column}
+.bar-tot .lbl{font-size:11px;color:var(--dim);font-weight:700;letter-spacing:.03em}
+.bar-tot .amt{font-size:20px;font-weight:900;letter-spacing:-.01em;line-height:1.3}
+.bar-tot .amt.mo{color:var(--accent)}
+.bar-tot .amt small{font-size:11.5px;color:var(--muted);font-weight:600;margin-left:3px}
+.bar-tot .sep{width:1px;height:34px;background:var(--line)}
+.bar-hint{font-size:13.5px;color:var(--muted);font-weight:600}
+.bar-hint[hidden]{display:none}
+.bar-actions{display:flex;gap:10px;align-items:center}
+
+/* floating */
+.floats{position:fixed;right:18px;bottom:100px;z-index:85;display:flex;flex-direction:column;gap:10px}
+.float-btn{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(0,0,0,.45);transition:transform .15s;position:relative}
+.float-btn:hover{transform:translateY(-3px)}
+.float-cart{background:var(--accent);color:#04121F}
+.float-kakao{background:#FEE500;color:#1A1A1A}
+.float-tel{background:var(--surface);border:1px solid var(--line-hi);color:var(--accent)}
+.float-btn svg{width:24px;height:24px}
+.cart-count{position:absolute;top:-4px;right:-4px;background:var(--danger);color:#fff;font-size:11px;font-weight:900;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+
+/* drawer / modal */
+.overlay{position:fixed;inset:0;z-index:120;background:rgba(2,5,10,.78);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:18px}
+.overlay.open{display:flex}
+.modal{background:#0C121C;border:1px solid var(--line-hi);border-radius:22px;width:100%;max-width:560px;max-height:92vh;overflow-y:auto;padding:26px;opacity:0;transform:translateY(14px) scale(.98);transition:opacity .25s,transform .25s cubic-bezier(.16,1,.3,1)}
+.overlay.open .modal{opacity:1;transform:none}
+.modal-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.modal-head h3{font-size:19px;font-weight:900}
+.modal-x{width:34px;height:34px;border-radius:10px;font-size:20px;color:var(--dim);display:flex;align-items:center;justify-content:center}
+.modal-x:hover{color:var(--text);background:rgba(255,255,255,.06)}
+
+/* cart drawer (right) */
+.drawer{position:fixed;inset:0;z-index:115;display:none}
+.drawer.open{display:block}
+.drawer-bg{position:absolute;inset:0;background:rgba(2,5,10,.7);backdrop-filter:blur(6px);opacity:0;transition:opacity .25s}
+.drawer.open .drawer-bg{opacity:1}
+.drawer-panel{position:absolute;top:0;right:0;bottom:0;width:min(440px,100%);background:#0A0F17;border-left:1px solid var(--line-hi);display:flex;flex-direction:column;transform:translateX(100%);transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.drawer.open .drawer-panel{transform:none}
+.drawer-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.drawer-head h3{font-size:18px;font-weight:900}
+.drawer-body{flex:1;overflow-y:auto;padding:16px 22px}
+.cart-empty{text-align:center;color:var(--dim);padding:50px 0;font-size:14px}
+.cart-group{margin-bottom:18px}
+.cart-group .cg-t{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.04em;margin-bottom:8px;text-transform:uppercase}
+.ci{display:flex;gap:10px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.ci .ci-main{flex:1}
+.ci .ci-name{font-weight:700;font-size:14px}
+.ci .ci-meta{font-size:12px;color:var(--dim);margin-top:2px}
+.ci .ci-price{font-weight:800;font-size:14px;white-space:nowrap}
+.ci-rm{background:none;border:none;padding:0;cursor:pointer;color:var(--dim);font-size:12px;text-decoration:underline;text-underline-offset:2px;margin-top:4px;display:inline-block}
+.ci-rm:hover{color:var(--danger)}
+.ci-rm:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+/* 관리 표 선택 하이라이트 (FIX-6) */
+.cmp .add-btn.on-radio{background:var(--accent);color:#04121F;border-color:var(--accent)}
+.cmp td.td-on{box-shadow:inset 0 0 0 2px var(--accent);background:rgba(57,209,255,.08)}
+/* 신규개원 히어로 카드 선택 */
+.hero-pkg.sel{outline:2px solid var(--accent);outline-offset:3px}
+/* toast */
+#toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(12px);z-index:130;background:#101826;border:1px solid var(--line-hi);color:var(--text);font-size:13.5px;font-weight:600;padding:12px 18px;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:88vw;text-align:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* 기존 홈피 리뉴얼 콜아웃 */
+.renewal-box{background:rgba(255,255,255,.03);border:1px dashed var(--line-hi);border-radius:var(--r-lg);padding:18px 20px;margin-bottom:22px}
+.renewal-box .rb-h{font-size:14px;font-weight:800;color:var(--muted);margin-bottom:12px}
+.renewal-box .rb-h b{color:var(--accent)}
+.ci-qty{display:inline-flex;align-items:center;gap:4px;margin-top:6px}
+.ci-qty button{width:24px;height:24px;border-radius:6px;background:rgba(255,255,255,.06);font-weight:900;font-size:14px}
+.ci-qty span{min-width:26px;text-align:center;font-weight:800;font-size:13px}
+.drawer-foot{border-top:1px solid var(--line-hi);padding:18px 22px;background:rgba(255,255,255,.02)}
+.dt-row{display:flex;justify-content:space-between;font-size:13.5px;margin-bottom:7px;color:var(--muted)}
+.dt-row.mo b{color:var(--accent)}
+.dt-row b{color:var(--text);font-weight:800}
+.dt-vat{font-size:11.5px;color:var(--dim);text-align:right;margin:2px 0 14px}
+
+/* form */
+.quote-box{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:14px;padding:15px 17px;margin-bottom:18px;font-size:13px}
+.quote-box .qb-title{font-weight:800;color:var(--muted);font-size:12px;letter-spacing:.05em;margin-bottom:9px}
+.quote-box ul{list-style:none;display:flex;flex-direction:column;gap:5px;max-height:150px;overflow-y:auto}
+.quote-box li{display:flex;justify-content:space-between;gap:12px}
+.quote-box li span:last-child{color:var(--muted);white-space:nowrap}
+.quote-box li.none{color:var(--dim)}
+.quote-box .qb-tot{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:10px;padding-top:10px;font-weight:800}
+.quote-box .qb-tot b{font-size:15px}
+.fld{margin-bottom:13px}
+.fld label{display:block;font-size:12.5px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.fld label .req{color:var(--danger)}
+.fld input,.fld textarea,.fld select{width:100%;background:#070B12;border:1px solid var(--line-hi);border-radius:11px;padding:12px 13px;color:var(--text);font-size:14.5px;outline:none;transition:border-color .15s}
+.fld input:focus,.fld textarea:focus,.fld select:focus{border-color:var(--accent)}
+.fld textarea{resize:none}
+.fld-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.consent{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0;font-size:13px;color:var(--muted)}
+.consent input{accent-color:var(--accent);width:17px;height:17px;margin-top:2px;flex-shrink:0}
+.consent button{color:var(--accent);text-decoration:underline;text-underline-offset:2px;font-size:12.5px;font-weight:700}
+.form-err{display:none;color:var(--danger);font-size:13px;font-weight:700;margin-bottom:12px}
+.form-err.show{display:block}
+.submit-btn{width:100%;background:var(--accent);color:#04121F;font-weight:900;font-size:16px;padding:15px;border-radius:13px;transition:background .15s}
+.submit-btn:hover{background:#5CDBFF}
+.submit-btn:disabled{opacity:.55;cursor:wait}
+.alt-send{margin-top:13px;display:none;flex-direction:column;gap:9px}
+.alt-send.show{display:flex}
+.alt-send .alt-note{font-size:12.5px;color:var(--muted);text-align:center}
+.alt-btn{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;border:1px solid var(--line-hi);border-radius:12px;padding:12px;font-size:14px;font-weight:800;background:rgba(255,255,255,.03);transition:border-color .15s}
+.alt-btn:hover{border-color:var(--accent)}
+.alt-btn.kakao{background:#FEE500;color:#1A1A1A;border-color:#FEE500}
+.done{display:none;text-align:center;padding:24px 0 8px}
+.done.show{display:block}
+.done .ok{width:62px;height:62px;border-radius:50%;background:var(--accent-soft);border:1px solid rgba(57,209,255,.4);color:var(--accent);font-size:29px;font-weight:900;display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.done h4{font-size:20px;font-weight:900;margin-bottom:9px}
+.done p{color:var(--muted);font-size:14px;margin-bottom:20px}
+.privacy-body{font-size:13.5px;color:var(--muted);display:flex;flex-direction:column;gap:11px}
+.privacy-body b{color:var(--text)}
+
+@media (max-width:900px){
+  .g2,.g3{grid-template-columns:1fr}
+  .nav-links{display:none}
+}
+@media (max-width:640px){
+  body{padding-bottom:176px}
+  .hero{padding-top:calc(var(--nav-h) + 40px);text-align:left}
+  .hero-cta{justify-content:flex-start}
+  .g-auto{grid-template-columns:1fr}
+  .hero-pkg{padding:24px;flex-direction:column;align-items:stretch}
+  .hero-pkg .r{text-align:left;border-top:1px solid var(--line);padding-top:16px}
+  .bar-in{flex-direction:column;align-items:stretch;gap:10px;padding:12px 16px}
+  .bar-tot{justify-content:space-between}
+  .bar-actions .btn{flex:1}
+  .floats{bottom:180px;right:14px}
+  .float-cart{display:none} /* 모바일: 하단 바 장바구니로 통합 (P5) */
+  .fld-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<nav aria-label="주 메뉴">
+  <div class="nav-in">
+    <a class="logo" href="#top" aria-label="메디앤메디 홈"><span class="mark">M</span> 메디앤메디</a>
+    <div class="nav-links">
+      <a href="#newopen">신규개원</a>
+      <a href="#why-geo">홈페이지·GEO</a>
+      <a href="#mgmt">관리</a>
+      <a href="#video">영상</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <button class="btn btn-accent" data-open-consult>상담 신청</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="badge rv"><span class="dot"></span> Dental Marketing Suite</div>
+    <h1 class="rv d1">치과 마케팅, <em>담고 → 견적 → 상담</em>까지<br>한 페이지에서</h1>
+    <p class="sub rv d2">
+      신규개원부터 GEO 홈페이지·영상·월 관리까지. 필요한 상품을 장바구니에 담으면
+      견적이 실시간으로 계산됩니다. 치과 전문 마케팅 파트너 메디앤메디.
+    </p>
+    <div class="hero-cta rv d3">
+      <a class="btn btn-accent btn-lg" href="#newopen">개원 준비 중이에요</a>
+      <a class="btn btn-ghost btn-lg" href="#why-geo">운영 중인 병원이에요</a>
+      <button class="btn btn-text btn-lg" data-open-consult>상담 먼저 하기 →</button>
+    </div>
+    <div class="stats rv d3">
+      <div class="stat"><b>85+</b><span>운영 병의원</span></div>
+      <div class="stat"><b>28</b><span>개원 세팅 표준업무</span></div>
+      <div class="stat"><b>10+</b><span>구축·관리 채널</span></div>
+      <div class="stat"><b>90일</b><span>표준 워크플랜</span></div>
+    </div>
+    <p class="stats-cap rv d3">2026 상반기 운영 기준 · 모든 금액 부가세 별도</p>
+  </div>
+</header>
+
+<!-- 1. 신규개원 -->
+<section class="sec" id="newopen">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">New Opening</span>
+      <h2>개원의 모든 준비, <em>한 번에</em></h2>
+      <p>개원에 필요한 온라인 전 과정을 약 2개월에 걸쳐 세팅합니다.</p>
+    </div>
+    <div class="hero-pkg rv" id="newopen-card">
+      <span class="glow"></span>
+      <div class="l">
+        <h3>신규개원 패키지 <span class="tag">개원 −45일 → +30일</span></h3>
+        <p>상권·브랜드 전략부터 포털·채널 세팅, 개원 홈페이지(원페이지형·GEO 기본 구조), 모바일 주의사항 패키지, 개원 30일 보고서까지 — 28개 표준 업무를 한 번에.</p>
+        <ul>
+          <li>전략·브랜드</li><li>포털·지도 7종</li><li>채널 구축 6종</li><li>디자인 세팅</li>
+          <li>개원 홈페이지(원페이지형)</li><li>주의사항 패키지</li><li>리뷰 체계</li><li>심의·개원 30일 보고서</li>
+        </ul>
+        <p class="hp-note">상위 홈페이지(멀티 12P 등)로 키우실 땐 포함 원페이지분 200만원을 차감한 <b>차액만 추가</b>됩니다.</p>
+        <div class="l-links">
+          <a class="btn btn-ghost" href="workplan.html" target="_blank" rel="noopener">📅 45일 워크플랜 보기</a>
+        </div>
+      </div>
+      <div class="r">
+        <div class="price"><span id="price-newopen">200</span><small>만원</small></div>
+        <div class="vat">부가세 별도 · 촬영/인쇄/광고비 실비 별도</div>
+        <button class="btn btn-accent btn-lg" style="width:100%" data-toggle="newopen" data-key="newopen" data-off-label="장바구니 담기">장바구니 담기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY GEO — 설득 브리지 (dental-geo-score 서사 이식) -->
+<section class="sec" id="why-geo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">Why GEO</span>
+      <h2>환자의 검색이 <em>AI 답변</em>으로 바뀌고 있습니다</h2>
+      <p>네이버 AI 브리핑, ChatGPT, Perplexity — 이제 환자는 목록이 아니라 <b style="color:var(--text)">답변</b>을 받습니다.<br>그 답변에 인용되는 병원과 아닌 병원의 차이가 여기서 시작됩니다.</p>
+    </div>
+    <div class="geo-flow rv">
+      <div class="gf-step"><span class="gf-n">1</span><h4>환자가 AI에 묻고</h4><p>"이 근처 임플란트 상담받을 만한 치과는?"</p></div>
+      <div class="gf-arrow">→</div>
+      <div class="gf-step"><span class="gf-n">2</span><h4>AI가 출처를 고르고</h4><p>읽기 쉬운 구조와 신뢰 신호를 갖춘 페이지가 인용됩니다</p></div>
+      <div class="gf-arrow">→</div>
+      <div class="gf-step"><span class="gf-n">3</span><h4>인용된 병원이 선택받습니다</h4><p>답변 속에 등장한 병원만 환자에게 도달합니다</p></div>
+    </div>
+    <div class="geo-demo rv d1">
+      <div class="gd-chat">
+        <div class="gd-q">이 근처에서 임플란트 상담받을 만한 치과 알려줘</div>
+        <div class="gd-a"><b>AI 답변</b>"△△역 인근이라면 <u>○○치과</u>를 참고할 만합니다. 치료 대상과 진료 과정, 기간·주의사항이 홈페이지에 구조적으로 정리되어 있고, 의료진 자격 정보가 명확해…"<span class="gd-src">출처: ○○치과 홈페이지 · 닥터칼럼</span></div>
+        <div class="gd-note">· AI 응답 시뮬레이션 예시입니다. 실제 답변은 모델·질의·시점에 따라 달라질 수 있습니다.</div>
+      </div>
+      <div class="gd-side">
+        <h4>AI가 병원을 읽는 <b>7가지 신호</b></h4>
+        <div class="gd-chips">
+          <span>JSON-LD 구조화 데이터</span><span>Answer-first · FAQ 구조</span><span>전문성·자격 신호</span><span>읽기 쉬운 콘텐츠 구조</span><span>NAP(상호·주소·전화) 일관성</span><span>진료 허브·내부 링크</span><span>최신 콘텐츠 축적</span>
+        </div>
+        <p class="gd-tie">이 구조를 만드는 것이 <b>GEO 홈페이지</b>, 인용될 출처를 쌓는 것이 <b>GEO 콘텐츠</b>입니다.</p>
+        <a class="btn btn-accent" href="https://dental-geo-score.vercel.app/" target="_blank" rel="noopener">내 병원 무료 GEO 진단 — 7신호 점수 즉시 확인 ↗</a>
+        <p class="gd-cap">ChatGPT·Perplexity 실측 인용 확인은 진단 후 신청할 수 있습니다</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. 홈페이지 -->
+<section class="sec" id="homepage" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">GEO Homepage</span>
+      <h2>검색과 AI가 찾아내는 <em>GEO 홈페이지</em></h2>
+      <p>위 7가지 신호를 갖춘 구조로 짓습니다 — 모든 신규 구축에 JSON-LD·Answer-first 구조 기본 내장.<br>신규 구축은 5단계, 기존 홈페이지 보유는 별도 리뉴얼.</p>
+      <div class="step-line">공식: <b>홈피 베이스</b> + <b>GEO 모듈</b>(닥터칼럼 3건·임상 3건·세팅) + <b>브랜딩영상</b>(프리미엄)</div>
+    </div>
+    <div class="renewal-box rv">
+      <div class="rb-h">이미 홈페이지가 있으신가요? <b>기존 홈피 유지 + GEO 보강</b></div>
+      <div class="grid g-auto" id="renewal-cards"></div>
+    </div>
+    <p class="stats-cap" style="text-align:left;margin:0 0 12px;font-weight:700;color:var(--muted)">▼ 신규 구축 (홈페이지는 <b style="color:var(--accent)">1개만</b> 선택됩니다)</p>
+    <div class="grid g-auto" id="homepage-cards"></div>
+    <p class="stats-cap" style="text-align:center;margin-top:16px">게시판(닥터칼럼·임상)은 초기 3건씩 구축 포함 · 이후 지속 등록은 아래 GEO 콘텐츠 건별로 진행됩니다.</p>
+  </div>
+</section>
+
+<!-- 3. 관리 -->
+<section class="sec" id="mgmt">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">Monthly Care</span>
+      <h2>매달 병원을 키우는 <em>관리 패키지</em></h2>
+      <p>구축 이후, 콘텐츠·채널·리포트를 3단계로 운영합니다.</p>
+    </div>
+    <div class="grid g3 rv">
+      <div class="prc" data-card="mg-basic">
+        <span class="glow"></span>
+        <div class="prc-head"><h3>베이직</h3><p>검색하면 제대로 나오는 병원을 유지</p></div>
+        <div class="prc-price"><b id="price-mg-basic">100만원</b><span>/월 · VAT 별도</span></div>
+        <ul class="prc-list">
+          <li>자사 채널 관리 — 카카오채널·블로그·플레이스</li>
+          <li>블로그 콘텐츠 월 2건</li>
+          <li>숏폼 자사 채널 업로드</li>
+          <li>월간 자동 리포트</li>
+        </ul>
+        <button class="add-btn" type="button" data-toggle="mgmt" data-key="mg-basic" aria-label="관리 베이직 담기">담기</button>
+      </div>
+      <div class="prc featured" data-card="mg-standard">
+        <div class="cap">추천 · 개원 후 표준</div>
+        <span class="glow"></span>
+        <div class="prc-head"><h3>스탠다드</h3><p>문의와 예약이 늘어나는 병원으로</p></div>
+        <div class="prc-price"><b id="price-mg-standard">250만원</b><span>/월 +광고비 · VAT 별도</span></div>
+        <ul class="prc-list">
+          <li>베이직 전체 포함</li>
+          <li>OSMU 4채널 배포 — 유튜브·인스타·네이버클립·성과정리</li>
+          <li>폐쇄몰 1곳 관리 (모두닥/강남언니)</li>
+          <li>블로그 월 6건 (임상 포함) + 검색·플레이스 광고 운영</li>
+          <li>실행업무 월간 비교 리포트</li>
+        </ul>
+        <button class="add-btn" type="button" data-toggle="mgmt" data-key="mg-standard" aria-label="관리 스탠다드 담기">담기</button>
+      </div>
+      <div class="prc" data-card="mg-premium">
+        <span class="glow"></span>
+        <div class="prc-head"><h3>프리미엄</h3><p>지역에서 먼저 떠오르는 병원으로</p></div>
+        <div class="prc-price"><b id="price-mg-premium">450만원</b><span>/월 +광고비 · VAT 별도</span></div>
+        <ul class="prc-list">
+          <li>스탠다드 전체 포함</li>
+          <li>폐쇄몰 복수 + 채널별 최적화 + 후기·문의 관리</li>
+          <li>숏폼 채널별 재편집 · 카카오 CRM 환자 리콜</li>
+          <li>블로그 월 8건+ (원장 브랜딩)</li>
+          <li>성과 풀 리포트 (예약·매출·AI 인용 현황) · 월 1회 전략회의</li>
+        </ul>
+        <button class="add-btn" type="button" data-toggle="mgmt" data-key="mg-premium" aria-label="관리 프리미엄 담기">담기</button>
+      </div>
+    </div>
+    <p class="stats-cap" style="text-align:center;margin-top:16px">관리 등급은 1개만 선택됩니다 · 최소 계약 3개월 권장 · 폐쇄몰(모두닥·강남언니)은 등급에 포함</p>
+  </div>
+</section>
+
+<!-- 4. 영상 -->
+<section class="sec" id="video" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">Video · OSMU</span>
+      <h2>한 번 찍어 네 채널로, <em>OSMU 영상</em></h2>
+      <p>한 번 만든 숏폼을 4개 채널에 확산합니다. 원소스 멀티유즈.</p>
+    </div>
+    <div class="osmu rv">
+      <h4>숏폼 1편 → <b>4채널 확산</b> (One Source Multi Use)</h4>
+      <div class="osmu-flow">
+        <div class="osmu-src">숏폼 1편<br>제작</div>
+        <div class="osmu-arrow">→</div>
+        <div class="osmu-chs">
+          <div class="osmu-ch"><b>카카오채널</b><span>환자 관리 (CRM)</span></div>
+          <div class="osmu-ch"><b>유튜브 숏폼</b><span>노출·트래픽</span></div>
+          <div class="osmu-ch"><b>네이버 클립</b><span>네이버 AI</span></div>
+          <div class="osmu-ch"><b>인스타그램</b><span>노출·트래픽</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="grid g-auto" id="video-cards"></div>
+    <p class="stats-cap" style="text-align:center;margin-top:14px">채널 업로드·운영은 관리 패키지에 포함됩니다 (제작비와 분리) · 드론·스튜디오·헤어메이크업·배우 등은 별도 견적</p>
+  </div>
+</section>
+
+<!-- 5. GEO 콘텐츠 -->
+<section class="sec" id="geo">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">GEO Content</span>
+      <h2>쌓일수록 강해지는 <em>GEO 콘텐츠</em></h2>
+      <p>AI가 인용할 '출처'를 쌓는 작업입니다. 칼럼과 임상 사례가 쌓일수록 답변에 등장할 근거가 늘어납니다.</p>
+    </div>
+    <div class="grid g2 rv" id="geo-cards" style="max-width:760px;margin:0 auto"></div>
+  </div>
+</section>
+
+<!-- ═══════════ P1 신뢰 블록 (사례 자료 수급 후 주석 해제·내용 교체) ═══════════
+<section class="sec" id="proof" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-tag">Results</span>
+      <h2>함께한 병원의 변화</h2>
+    </div>
+    <div class="grid g3">
+      [사례 카드 ×3: 지역+진료과목 익명 표기 / 기간 / 핵심 지표(플레이스 순위·리뷰 수·예약 등) / 한 줄 코멘트]
+    </div>
+    <p class="stats-cap" style="text-align:center;margin-top:14px">계약·해지·환불 기준 요약 한 줄 + 상세는 상담 시 안내</p>
+  </div>
+</section>
+═══════════════════════════════════════════════════════════════════════ -->
+
+<!-- FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="sec-tag">FAQ</span><h2>자주 묻는 질문</h2></div>
+    <div class="faq-list rv">
+      <details><summary><span class="q">여러 상품을 함께 담아도 되나요?</span><span class="chev">▾</span></summary><div class="a">네. 신규개원·홈페이지·관리 패키지는 각 1개씩, 영상·GEO 콘텐츠는 수량으로 담깁니다. 장바구니에서 월 구독과 일회성 비용이 나눠 계산됩니다.</div></details>
+      <details><summary><span class="q">GEO가 뭔가요? SEO와 어떻게 다른가요?</span><span class="chev">▾</span></summary><div class="a">SEO가 검색 목록의 상위 노출을 다룬다면, GEO(Generative Engine Optimization)는 네이버 AI 브리핑·ChatGPT 같은 AI가 답변을 만들 때 우리 홈페이지를 <b>출처로 인용</b>하도록 구조를 만드는 작업입니다. 구조화 데이터(JSON-LD)·Answer-first 구성·전문성 신호 등 7가지 신호가 기준이며, 무료 GEO 진단에서 현재 점수를 바로 확인할 수 있습니다.</div></details>
+      <details><summary><span class="q">신규개원 패키지에 홈페이지가 포함되나요?</span><span class="chev">▾</span></summary><div class="a">네, 원페이지형(GEO 기본 구조) 홈페이지가 포함됩니다. 멀티 12P 등 상위 구축을 원하시면 포함분 200만원을 차감한 차액만 추가됩니다. 예를 들어 멀티 12P+GEO(600만원) 선택 시 +400만원으로 계산되며, 장바구니가 자동으로 반영합니다.</div></details>
+      <details><summary><span class="q">표시 가격에 부가세가 포함인가요?</span><span class="chev">▾</span></summary><div class="a">아니요, 모든 금액은 부가세(VAT) 별도입니다. 장바구니에 부가세 포함 금액도 함께 표시됩니다.</div></details>
+      <details><summary><span class="q">숏폼은 채널마다 따로 만드나요?</span><span class="chev">▾</span></summary><div class="a">아니요. 한 편을 제작해 유튜브·인스타·네이버클립·카카오채널 4곳에 맞춰 활용하는 원소스 멀티유즈 방식입니다. 채널 업로드·운영은 관리 패키지에 포함됩니다.</div></details>
+      <details><summary><span class="q">홈페이지 게시판에 콘텐츠를 계속 올릴 수 있나요?</span><span class="chev">▾</span></summary><div class="a">구축 시 닥터칼럼·임상콘텐츠 각 3건이 포함됩니다. 이후 지속 등록은 GEO 콘텐츠 건별(닥터칼럼 15만·임상 20만)로 진행하거나 관리 패키지에서 운영합니다.</div></details>
+      <details><summary><span class="q">임상(치료 전후) 콘텐츠는 문제 없나요?</span><span class="chev">▾</span></summary><div class="a">기획 단계부터 의료광고법(의료법 제56조) 표현 기준을 검토하고, 발행 전 점검과 고지 영역을 반영합니다.</div></details>
+      <details><summary><span class="q">견적을 확정하면 어떻게 진행되나요?</span><span class="chev">▾</span></summary><div class="a">장바구니에서 문의·견적을 신청하시면 담당자가 확인 후 연락드려 구성을 최종 확정합니다. 전자계약·결제 안내는 상담 시 함께 드립니다.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="sec final-cta" id="start">
+  <div class="wrap">
+    <div class="final-box rv">
+      <span class="sec-tag">Ready when you are</span>
+      <h2>"진료는 원장님이,<br><em>나머지는 메디앤메디가.</em>"</h2>
+      <p>담아두신 견적 그대로 상담을 신청하세요. 상담과 견적 안내는 무료이며, 계약 전 비용이 없습니다.</p>
+      <div class="final-btns">
+        <button class="btn btn-accent btn-lg" data-open-consult>문의·견적 신청하기</button>
+        <button class="btn btn-ghost btn-lg" data-open-cart>장바구니 확인</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="foot-in">
+    <div>
+      <div class="foot-brand">메디앤메디 <span class="wordmark">MEDI<em>&amp;</em>MEDI</span></div>
+      <div>치과 전문 마케팅 파트너</div>
+      <div id="foot-contact"></div>
+    </div>
+    <div class="foot-links"><button data-open-privacy>개인정보 처리방침</button></div>
+  </div>
+  <div style="text-align:center;margin-top:24px;color:var(--dim);font-size:12px">© <span id="yy"></span> MEDI&amp;MEDI. All rights reserved.</div>
+</footer>
+
+<!-- BOTTOM BAR -->
+<div class="bar" role="region" aria-label="견적 합계">
+  <div class="bar-in">
+    <div class="bar-tot" id="bar-tot" aria-live="polite" aria-atomic="true">
+      <div class="b"><span class="lbl">월 구독 (VAT 별도)</span><span class="amt mo"><span id="bar-mo">0</span><small>원/월</small></span></div>
+      <div class="sep"></div>
+      <div class="b"><span class="lbl">일회성 (VAT 별도)</span><span class="amt"><span id="bar-once">0</span><small>원</small></span></div>
+    </div>
+    <div class="bar-hint" id="bar-hint">원하는 상품을 담으면 견적이 여기에 계산됩니다</div>
+    <div class="bar-actions">
+      <button class="btn btn-ghost" data-open-cart type="button">장바구니 <span id="bar-cnt">0</span></button>
+      <button class="btn btn-accent btn-lg" data-open-consult type="button">문의·견적 신청</button>
+    </div>
+  </div>
+</div>
+
+<!-- FLOATS -->
+<div class="floats">
+  <button class="float-btn float-cart" data-open-cart aria-label="장바구니 열기">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+    <span class="cart-count" id="cart-count" hidden>0</span>
+  </button>
+  <a class="float-btn float-kakao" id="float-kakao" target="_blank" rel="noopener" aria-label="카카오톡 상담" hidden>
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.48 3 2 6.54 2 10.9c0 2.8 1.86 5.25 4.66 6.64-.2.75-.75 2.77-.86 3.2-.13.53.2.52.41.38.17-.11 2.65-1.8 3.72-2.53.66.1 1.35.15 2.07.15 5.52 0 10-3.54 10-7.84S17.52 3 12 3z"/></svg>
+  </a>
+  <a class="float-btn float-tel" id="float-tel" aria-label="전화 상담" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  </a>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- CART DRAWER -->
+<div class="drawer" id="cart-drawer">
+  <div class="drawer-bg" data-close-cart></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true" aria-label="장바구니">
+    <div class="drawer-head">
+      <h3>장바구니</h3>
+      <button class="modal-x" data-close-cart aria-label="닫기">&times;</button>
+    </div>
+    <div class="drawer-body" id="cart-body"></div>
+    <div class="drawer-foot">
+      <div class="dt-row mo"><span>월 구독 합계</span><b><span id="dt-mo">0</span>원/월</b></div>
+      <div class="dt-row"><span>일회성 합계</span><b><span id="dt-once">0</span>원</b></div>
+      <div class="dt-vat" id="dt-vat"></div>
+      <button class="btn btn-accent btn-lg" style="width:100%" data-open-consult type="button">문의·견적 신청하기</button>
+    </div>
+  </div>
+</div>
+
+<!-- CONSULT MODAL -->
+<div class="overlay" id="consult-overlay" role="dialog" aria-modal="true" aria-labelledby="consult-title">
+  <div class="modal">
+    <div id="consult-form-view">
+      <div class="modal-head"><h3 id="consult-title">문의·견적 신청</h3><button class="modal-x" data-close aria-label="닫기">&times;</button></div>
+      <div class="quote-box">
+        <div class="qb-title">선택하신 견적</div>
+        <ul id="quote-list"></ul>
+        <div class="qb-tot"><span>월 <small>(VAT 별도)</small></span><b><span id="quote-mo">0</span>원</b></div>
+        <div class="qb-tot" style="border-top:none;margin-top:2px;padding-top:2px"><span>일회성</span><b><span id="quote-once">0</span>원</b></div>
+      </div>
+      <div class="fld"><label for="f-clinic">치과명 <span class="req">*</span></label><input id="f-clinic" type="text" placeholder="예: 메디치과의원" autocomplete="organization"></div>
+      <div class="fld-row">
+        <div class="fld"><label for="f-name">성함 / 직함 <span class="req">*</span></label><input id="f-name" type="text" placeholder="홍길동 원장" autocomplete="name"></div>
+        <div class="fld"><label for="f-phone">연락처 <span class="req">*</span></label><input id="f-phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel"></div>
+      </div>
+      <div class="fld"><label for="f-stage">현재 상황</label>
+        <select id="f-stage"><option value="">선택 안 함</option><option>개원 준비 중 (2개월 이내)</option><option>개원 준비 중 (2개월 이상 남음)</option><option>개원 1년 미만</option><option>운영 중</option></select>
+      </div>
+      <div class="fld"><label for="f-time">통화 가능 시간대</label>
+        <select id="f-time"><option value="">상관없음</option><option>오전 (9시~12시)</option><option>점심 (12시~14시)</option><option>오후 (14시~18시)</option><option>저녁 (18시 이후)</option></select>
+      </div>
+      <div class="fld"><label for="f-msg">문의 내용</label><textarea id="f-msg" rows="3" placeholder="궁금하신 점이나 병원 상황을 자유롭게 적어주세요."></textarea></div>
+      <label class="consent"><input type="checkbox" id="f-consent"><span>(필수) 상담 목적의 개인정보 수집·이용에 동의합니다. <button type="button" data-open-privacy>내용 보기</button></span></label>
+      <p class="form-err" id="form-err" role="alert" aria-live="assertive"></p>
+      <button class="submit-btn" id="submit-btn" type="button">문의·견적 신청하기</button>
+      <div class="alt-send" id="alt-send">
+        <p class="alt-note" id="alt-note"></p>
+        <button class="alt-btn kakao" id="alt-kakao" type="button" hidden>카카오톡으로 보내기 (내용 자동 복사)</button>
+        <a class="alt-btn" id="alt-mail" href="#">이메일로 보내기</a>
+        <button class="alt-btn" id="alt-copy" type="button">견적·신청 내용 복사하기</button>
+      </div>
+    </div>
+    <div class="done" id="consult-done">
+      <div class="ok">✓</div><h4>신청을 전송했습니다</h4>
+      <p>남겨주신 연락처로 확인 후 빠르게 연락드리겠습니다.<br>확실한 접수를 원하시면 아래 카카오톡 채널로도 보내주세요.</p>
+      <div style="display:flex;flex-direction:column;gap:9px">
+        <a class="alt-btn kakao" id="done-kakao" target="_blank" rel="noopener" hidden>카카오톡 채널로 바로 상담</a>
+        <button class="alt-btn" data-close type="button">닫기</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PRIVACY MODAL -->
+<div class="overlay" id="privacy-overlay" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="modal">
+    <div class="modal-head"><h3 id="privacy-title">개인정보 수집·이용 안내</h3><button class="modal-x" data-close aria-label="닫기">&times;</button></div>
+    <div class="privacy-body">
+      <p><b>수집 항목</b><br>치과명, 성함/직함, 연락처, 문의 내용, 견적 선택 내역</p>
+      <p><b>수집 목적</b><br>상담 진행 및 견적 안내, 문의 응대</p>
+      <p><b>보유 및 이용 기간</b><br>수집 목적 달성 시 또는 동의 철회 요청 시 지체 없이 파기합니다.</p>
+      <p><b>동의 거부 권리</b><br>동의를 거부하실 수 있으며, 이 경우 폼을 통한 신청이 제한됩니다. 카카오톡·전화 상담은 동의 없이 이용하실 수 있습니다.</p>
+      <p style="color:var(--dim);font-size:12.5px">문의: <span id="privacy-contact">메디앤메디</span></p>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =====================================================
+   CONFIG — 연락처/전송 설정. 이 블록만 수정하면 됩니다.
+   ===================================================== */
+const CONFIG = {
+  BRAND: '메디앤메디',
+  PHONE: '010-6269-7997',
+  KAKAO_URL: '',              // 카카오톡 채널 채팅 URL (개설 후 입력 → 버튼 자동 표시)
+  EMAIL: 'medinmedi24@gmail.com',
+  SCRIPT_URL: '',             // GAS 웹앱 URL (상담접수_GoogleAppsScript.gs 배포 후 입력)
+  GA4_ID: '',                 // GA4 측정 ID (G-XXXXXXX) — 입력 시 방문·담기·문의 퍼널 계측 자동 활성화
+  // --- 후속 단계 연결 지점 (현재 미사용) ---
+  MODUSIGN: { enabled: false, note: '전자계약(모두싸인) 연동은 백엔드 구축 후. 서버사이드 API 키 필요(클라이언트 노출 금지).' },
+  PAYMENT:  { enabled: false, note: '카드결제 PG(토스페이먼츠/포트원)는 별도 연동. ⚠ 결제금액은 반드시 서버에서 CATALOG 기준 재계산·승인, 시크릿키·웹훅 서명은 서버 전용. 이 페이지의 클라이언트 합계를 결제금액으로 그대로 쓰면 금액 변조 가능.' },
+};
+
+/* ============ 리드 소스 태깅 + GA4 (CEO 리뷰 체리픽) ============ */
+const _p=new URLSearchParams(location.search); if(_p.get('src')) try{sessionStorage.setItem('mnm_src',_p.get('src'));}catch(e){}
+let LEAD_SRC='direct'; try{ LEAD_SRC=sessionStorage.getItem('mnm_src')||'direct'; }catch(e){}
+function track(name, params){ if(window.gtag) try{ gtag('event', name, params||{}); }catch(e){} }
+
+/* ============ 상품 카탈로그 (가격 수정은 여기서) ============ */
+// billing: 'once'(일회성) | 'monthly'(월). radio 카테고리는 1개만 선택됨.
+const CATALOG = {
+  // ── 기존 홈페이지 보유 병원 전용 (신규 구축 사다리와 다른 세그먼트) ──
+  renewal: { billing:'once', radio:true, items:[
+    { key:'hp-renew', name:'기존 홈페이지 GEO 리뉴얼', price:1500000, form:'기존홈피 보유', desc:'기존 홈페이지를 유지하며 신규 메인 + GEO 콘텐츠(닥터칼럼 3·임상 3) 추가. 홈페이지 신규 구축이 아닌 보강.' },
+  ]},
+  // ── 신규 구축 사다리 (가격↑ = 가치↑ 단조) ──
+  homepage: { billing:'once', radio:true, items:[
+    { key:'hp-1p',        name:'신규 원페이지',     price:2000000, form:'원페이지', desc:'단일 페이지 신규 홈페이지 구축' },
+    { key:'hp-1p-geo',    name:'원페이지 + GEO',    price:3000000, form:'원페이지+GEO', desc:'원페이지 + GEO 모듈(닥터칼럼 3·임상 3·세팅)' },
+    { key:'hp-multi',     name:'멀티 12P',          price:5000000, form:'12페이지', desc:'메인·소개·의료진·이용안내 + 진료강화 6P + 게시판' },
+    { key:'hp-multi-geo', name:'멀티 12P + GEO',    price:6000000, form:'12P+GEO', desc:'멀티 12P + GEO 모듈(닥터칼럼 3·임상 3·세팅)', best:true },
+    { key:'hp-premium',   name:'GEO 브랜딩 토탈',   price:10000000, form:'18P+영상', desc:'확장 18P + GEO 모듈 + 브랜딩영상 + <b>전담 PM</b> + <b>드론 촬영 무상(50만 상당)</b> + 우선 런칭. 스튜디오·헤어메이크업·배우 별도.' },
+  ]},
+  mgmt: { billing:'monthly', radio:true, items:[
+    { key:'mg-basic',    name:'관리 · 베이직',   price:1000000 },
+    { key:'mg-standard', name:'관리 · 스탠다드', price:2500000, note:'광고비 별도' },
+    { key:'mg-premium',  name:'관리 · 프리미엄', price:4500000, note:'광고비 별도' },
+  ]},
+  video: { billing:'once', radio:false, items:[
+    { key:'v-brand',      name:'브랜딩 영상 (롱폼)', price:3000000, form:'롱폼', desc:'병원 소개·브랜드 필름 1편 (촬영 포함)', option:{ key:'drone', label:'드론 촬영 추가', price:500000 } },
+    { key:'v-brandshort', name:'브랜딩 숏폼',        price:500000,  form:'숏폼', desc:'브랜딩 숏폼 1편 (촬영 포함)', unit:'편' },
+    { key:'v-geo1',       name:'GEO 숏폼 · 1편',     price:300000,  form:'OSMU', desc:'정보성 숏폼 1편 (4채널 활용)' },
+    { key:'v-geo5',       name:'GEO 숏폼 · 5편',     price:1100000, form:'OSMU', desc:'편당 22만 · 5편 묶음' },
+    { key:'v-geo10',      name:'GEO 숏폼 · 10편',    price:2000000, form:'OSMU', desc:'편당 20만 · 10편 묶음', best:true },
+    { key:'v-geo20',      name:'GEO 숏폼 · 20편',    price:3600000, form:'OSMU', desc:'편당 18만 · 20편 대량' },
+    { key:'v-motion',     name:'모션그래픽 (템플릿)', price:300000,  form:'숏폼', desc:'원내 DID·엘리베이터·홈페이지', unit:'편' },
+  ]},
+  geo: { billing:'once', radio:false, items:[
+    { key:'geo-column',   name:'GEO 닥터칼럼',  price:150000, form:'건별', desc:'홈페이지 임베드 전문 칼럼 · GEO 구조', unit:'건' },
+    { key:'geo-clinical', name:'임상콘텐츠',    price:200000, form:'건별', desc:'치료 전후 · 의료광고법 검수·고지 포함', unit:'건' },
+  ]},
+  newopen: { billing:'once', radio:true, items:[
+    { key:'newopen', name:'신규개원 패키지', price:2000000, desc:'개원 전 과정 세팅 · 약 2개월' },
+  ]},
+};
+const RADIO_CATS = Object.keys(CATALOG).filter(c => CATALOG[c].radio);
+const findItem = key => { for (const c in CATALOG){ const it = CATALOG[c].items.find(i=>i.key===key); if(it) return {...it, cat:c, billing:CATALOG[c].billing}; } return null; };
+
+/* ============ 장바구니 상태 ============ */
+const CART = []; // {key,name,price,qty,billing,cat,drone?}
+const won = n => n.toLocaleString('ko-KR');
+const manwon = n => (n>=10000 && n%10000===0) ? (n/10000).toLocaleString('ko-KR')+'만원' : won(n)+'원';
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+
+function cartFind(key){ return CART.find(c=>c.key===key); }
+/* 신규개원 결합 업그레이드: 포함 원페이지분(200만) 차감 (B-1 A안) */
+const UPGRADEABLE = ['hp-1p-geo','hp-multi','hp-multi-geo','hp-premium'];
+const NEWOPEN_HP_CREDIT = 2000000;
+function hpUpgraded(c){ return c.cat==='homepage' && UPGRADEABLE.includes(c.key) && !!cartFind('newopen'); }
+function lineName(c){ return c.name + (c.drone ? ' + 드론' : '') + (hpUpgraded(c) ? ' (개원 결합 업그레이드)' : ''); }
+function linePrice(c){ let unit = c.price + (c.drone ? c.dronePrice : 0); if(hpUpgraded(c)) unit -= NEWOPEN_HP_CREDIT; return unit * c.qty; }
+
+function removeKeySilent(key){ const c=cartFind(key); if(c) CART.splice(CART.indexOf(c),1); }
+const isNewBuildKey = k => CATALOG.homepage.items.some(i=>i.key===k);
+// 상호 포함·배타 관계 해소 — 이중 결제 방지 (FIX-5 + B-1 차액 업그레이드 + A-1 리뉴얼 배타)
+function resolveConflicts(addedKey){
+  const msgs=[];
+  if(addedKey==='newopen'){
+    if(cartFind('hp-renew')){ removeKeySilent('hp-renew'); msgs.push('신규개원(신규 구축)과 기존 홈피 리뉴얼은 함께 진행하지 않아 리뉴얼을 해제했어요.'); }
+    if(cartFind('hp-1p')){ removeKeySilent('hp-1p'); msgs.push('신규개원 패키지에 원페이지형 홈페이지가 포함되어, 원페이지 단품을 해제했어요.'); }
+    if(CART.some(c=>c.cat==='homepage')){ msgs.push('선택하신 홈페이지는 개원 포함 원페이지분 200만원을 차감한 업그레이드 차액으로 계산돼요.'); }
+  } else if(addedKey==='hp-1p' && cartFind('newopen')){
+    removeKeySilent('hp-1p'); msgs.push('신규개원 패키지에 원페이지형 홈페이지가 이미 포함되어 있어요.');
+  } else if(UPGRADEABLE.includes(addedKey) && cartFind('newopen')){
+    msgs.push('개원 포함 원페이지분 200만원을 차감해 업그레이드 차액으로 담았어요.');
+  } else if(addedKey==='hp-renew'){
+    let rm=false;
+    if(cartFind('newopen')){ removeKeySilent('newopen'); rm=true; }
+    for(let i=CART.length-1;i>=0;i--){ if(CART[i].cat==='homepage'){ CART.splice(i,1); rm=true; } }
+    if(rm) msgs.push('기존 홈피 리뉴얼은 신규 구축·신규개원과 함께 진행하지 않아, 함께 담긴 항목을 해제했어요.');
+  } else if(isNewBuildKey(addedKey) && cartFind('hp-renew')){
+    removeKeySilent('hp-renew'); msgs.push('신규 구축과 기존 홈피 리뉴얼은 함께 진행하지 않아 리뉴얼을 해제했어요.');
+  }
+  if(addedKey==='hp-premium' && cartFind('v-brand')){ removeKeySilent('v-brand'); msgs.push('GEO 브랜딩 토탈에 브랜딩 영상이 포함되어, 브랜딩 영상을 해제했어요.'); }
+  else if(addedKey==='v-brand' && cartFind('hp-premium')){ removeKeySilent('v-brand'); msgs.push('GEO 브랜딩 토탈에 브랜딩 영상이 이미 포함되어 있어요.'); }
+  return msgs.join(' ');
+}
+let _toastT=null;
+function toast(msg){
+  if(!msg) return;
+  const el=$('#toast'); el.textContent=msg; el.classList.add('show');
+  clearTimeout(_toastT); _toastT=setTimeout(()=>el.classList.remove('show'), 3200);
+}
+
+function toggleRadio(key){
+  const item = findItem(key); if(!item) return;
+  const existing = cartFind(key);
+  for(let i=CART.length-1;i>=0;i--){ if(CART[i].cat===item.cat && CART[i].key!==key) CART.splice(i,1); } // 같은 카테고리 교체
+  if(existing){ CART.splice(CART.indexOf(existing),1); syncUI(); return; } // 재클릭 → 해제
+  CART.push({ key:item.key, name:item.name, price:item.price, qty:1, billing:item.billing, cat:item.cat });
+  track('add_to_cart',{item_id:key, src:LEAD_SRC});
+  toast(resolveConflicts(key));
+  syncUI();
+}
+function setQty(key, delta){
+  const item = findItem(key); if(!item) return;
+  let c = cartFind(key);
+  if(!c){ if(delta<=0) return; c={ key:item.key, name:item.name, price:item.price, qty:0, billing:item.billing, cat:item.cat };
+    if(item.option){ c.droneEligible=true; c.drone=false; c.dronePrice=item.option.price; } CART.push(c); }
+  c.qty += delta;
+  if(c.qty<=0) CART.splice(CART.indexOf(c),1);
+  if(delta>0){ track('add_to_cart',{item_id:key, src:LEAD_SRC}); toast(resolveConflicts(key)); }
+  syncUI();
+}
+function setDrone(key, on){ const c=cartFind(key); if(c){ c.drone=on; c.dronePrice = findItem(key).option.price; syncUI(); } }
+function removeItem(key){ const c=cartFind(key); if(c) CART.splice(CART.indexOf(c),1); syncUI(); }
+
+function totals(){
+  let mo=0, once=0;
+  CART.forEach(c=>{ const amt=linePrice(c); if(c.billing==='monthly') mo+=amt; else once+=amt; });
+  return {mo, once};
+}
+
+/* ============ 렌더 ============ */
+const priceDisp = n => (n>=10000 && n%10000===0) ? {num:(n/10000).toLocaleString('ko-KR'), unit:'만원'} : {num:won(n), unit:'원'};
+function cardHTML(item, cat){
+  const billing = CATALOG[cat].billing;
+  const radio = CATALOG[cat].radio;
+  const pd = priceDisp(item.price);
+  const per = billing==='monthly' ? '월' : '';
+  const optHTML = item.option ? `<label class="opt-toggle" data-optrow="${item.key}"><input type="checkbox" data-opt="${item.key}"> ${item.option.label}<span class="op">+${manwon(item.option.price)}</span></label>` : '';
+  let control;
+  if(radio){
+    control = `<div class="pc-act"><button class="add-btn" data-toggle="${cat}" data-key="${item.key}">담기</button></div>`;
+  } else {
+    control = `<div class="pc-act"><div class="counter" role="group" aria-label="${item.name} 수량">
+        <button class="cbtn minus" type="button" data-minus="${item.key}" aria-label="수량 줄이기">−</button>
+        <span class="cnum" data-cnum="${item.key}" aria-live="polite">0</span>
+        <button class="cbtn plus" type="button" data-plus="${item.key}" aria-label="수량 늘리기">+</button>
+      </div></div>`;
+  }
+  return `<div class="pcard${item.best?' best':''}" data-card="${item.key}">
+    <span class="glow"></span>
+    <div class="pc-top"><h4>${item.name}</h4>${item.form?`<span class="form-tag">${item.form}</span>`:''}</div>
+    ${item.desc?`<p class="desc">${item.desc}</p>`:''}
+    ${item.note?`<p class="note">※ ${item.note}</p>`:''}
+    ${optHTML}
+    <div class="pc-price"><b>${pd.num}</b><span class="u">${pd.unit}${per?' / '+per:''}</span>${item.unit?`<span class="per">${item.unit}당</span>`:''}</div>
+    ${control}
+  </div>`;
+}
+function renderCatalog(){
+  $('#renewal-cards').innerHTML  = CATALOG.renewal.items.map(i=>cardHTML(i,'renewal')).join('');
+  $('#homepage-cards').innerHTML = CATALOG.homepage.items.map(i=>cardHTML(i,'homepage')).join('');
+  $('#video-cards').innerHTML    = CATALOG.video.items.map(i=>cardHTML(i,'video')).join('');
+  $('#geo-cards').innerHTML      = CATALOG.geo.items.map(i=>cardHTML(i,'geo')).join('');
+  // 가격 단일소스: 관리 표·신규개원 카드 가격을 CATALOG에서 주입 (FIX-9)
+  CATALOG.mgmt.items.forEach(i=>{ const el=$('#price-'+i.key); if(el) el.textContent = manwon(i.price); });
+  const no=$('#price-newopen'); if(no) no.textContent = (CATALOG.newopen.items[0].price/10000).toLocaleString('ko-KR');
+}
+
+function syncUI(){
+  // 카드 상태
+  $$('[data-card]').forEach(el=>{
+    const key = el.dataset.card; const c = cartFind(key);
+    el.classList.toggle('on', !!c);
+    const cnum = el.querySelector(`[data-cnum="${key}"]`); if(cnum) cnum.textContent = c?c.qty:0;
+    const optrow = el.querySelector(`[data-optrow="${key}"]`);
+    if(optrow){ const box=optrow.querySelector('input'); box.checked = !!(c&&c.drone); box.disabled = !c; optrow.style.opacity = c?1:.5; }
+  });
+  // 신규개원/관리(라디오) 카드·버튼 + 관리 표 셀 하이라이트 (FIX-6)
+  $$('[data-toggle]').forEach(btn=>{ const on = !!cartFind(btn.dataset.key); btn.textContent = on?'담김 ✓ (취소)':(btn.dataset.offLabel||'담기'); btn.classList.toggle('on-radio', on); const td=btn.closest('td'); if(td) td.classList.toggle('td-on', on); });
+  const noc = $('#newopen-card'); if(noc) noc.classList.toggle('sel', !!cartFind('newopen'));
+  // 합계
+  const {mo,once} = totals();
+  $('#bar-mo').textContent = won(mo);
+  $('#bar-once').textContent = won(once);
+  const cnt = CART.length;
+  $('#bar-cnt').textContent = cnt;
+  const badge = $('#cart-count'); badge.textContent = cnt; badge.hidden = cnt===0;
+  $('#bar-hint').hidden = cnt>0;
+  $('#bar-tot').style.display = cnt>0 ? 'flex' : 'none';
+  renderDrawer();
+}
+
+function renderDrawer(){
+  const body = $('#cart-body');
+  if(CART.length===0){ body.innerHTML = '<div class="cart-empty">담긴 상품이 없습니다.<br>원하는 상품을 담아보세요.</div>'; }
+  else {
+    const groups = { newopen:'신규개원', renewal:'홈페이지', homepage:'홈페이지', mgmt:'관리(월)', video:'영상', geo:'GEO 콘텐츠' };
+    let html='';
+    Object.keys(groups).forEach(cat=>{
+      const items = CART.filter(c=>c.cat===cat); if(!items.length) return;
+      html += `<div class="cart-group"><div class="cg-t">${groups[cat]}</div>`;
+      items.forEach(c=>{
+        const isQty = !RADIO_CATS.includes(c.cat);
+        html += `<div class="ci"><div class="ci-main">
+          <div class="ci-name">${lineName(c)}</div>
+          <div class="ci-meta">${manwon(c.price)}${c.billing==='monthly'?' / 월':''}${c.drone?' · 드론 +'+manwon(c.dronePrice):''}${hpUpgraded(c)?' · 개원 포함 원페이지분 −'+manwon(NEWOPEN_HP_CREDIT):''}</div>
+          ${isQty?`<div class="ci-qty"><button type="button" data-minus="${c.key}" aria-label="${lineName(c)} 수량 줄이기">−</button><span>${c.qty}</span><button type="button" data-plus="${c.key}" aria-label="${lineName(c)} 수량 늘리기">+</button></div>`:''}
+          <button type="button" class="ci-rm" data-rm="${c.key}" aria-label="${lineName(c)} 삭제">삭제</button>
+        </div><div class="ci-price">${won(linePrice(c))}원${c.billing==='monthly'?'/월':''}</div></div>`;
+      });
+      html += `</div>`;
+    });
+    body.innerHTML = html;
+  }
+  const {mo,once} = totals();
+  $('#dt-mo').textContent = won(mo);
+  $('#dt-once').textContent = won(once);
+  $('#dt-vat').innerHTML = (mo||once) ? `부가세 포함 시 · 월 ${won(Math.round(mo*1.1))}원 / 일회성 ${won(Math.round(once*1.1))}원` : '';
+}
+
+/* ============ 이벤트 ============ */
+document.addEventListener('click', e=>{
+  const tg = e.target.closest('[data-toggle]'); if(tg){ toggleRadio(tg.dataset.key); }
+  const pl = e.target.closest('[data-plus]');  if(pl){ setQty(pl.dataset.plus, +1); }
+  const mn = e.target.closest('[data-minus]'); if(mn){ setQty(mn.dataset.minus, -1); }
+  const rm = e.target.closest('[data-rm]');    if(rm){ removeItem(rm.dataset.rm); }
+});
+document.addEventListener('change', e=>{ if(e.target.matches('[data-opt]')) setDrone(e.target.dataset.opt, e.target.checked); });
+
+/* ============ 모달/드로어 ============ */
+let lastFocus=null;
+function openOverlay(ov){ lastFocus=document.activeElement; ov.classList.add('open'); document.body.style.overflow='hidden'; const f=ov.querySelector('input,button,select,textarea'); if(f) f.focus({preventScroll:true}); }
+function closeOverlay(ov){ ov.classList.remove('open'); if(!document.querySelector('.overlay.open')&&!$('#cart-drawer').classList.contains('open')) document.body.style.overflow=''; if(lastFocus) lastFocus.focus({preventScroll:true}); }
+function openCart(){ const d=$('#cart-drawer'); lastFocus=document.activeElement; d.classList.add('open'); document.body.style.overflow='hidden'; const f=d.querySelector('.drawer-head button'); if(f) f.focus({preventScroll:true}); }
+function closeCart(){ $('#cart-drawer').classList.remove('open'); if(!document.querySelector('.overlay.open')) document.body.style.overflow=''; }
+$$('.overlay').forEach(ov=>ov.addEventListener('click',e=>{ if(e.target===ov) closeOverlay(ov); }));
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ $$('.overlay.open').forEach(closeOverlay); closeCart(); } });
+/* 포커스 트랩 — 최상단 모달/드로어 안에서 Tab 순환 (P6) */
+document.addEventListener('keydown', e=>{
+  if(e.key!=='Tab') return;
+  const opens=[...document.querySelectorAll('.overlay.open .modal')];
+  let panel = opens[opens.length-1] || null;
+  if(!panel && $('#cart-drawer').classList.contains('open')) panel = document.querySelector('#cart-drawer .drawer-panel');
+  if(!panel) return;
+  const f=[...panel.querySelectorAll('button,[href],input,select,textarea')].filter(el=>!el.hidden && !el.disabled && (el.offsetWidth||el.offsetHeight));
+  if(!f.length) return;
+  const first=f[0], last=f[f.length-1];
+  if(e.shiftKey && document.activeElement===first){ last.focus(); e.preventDefault(); }
+  else if(!e.shiftKey && (document.activeElement===last || !panel.contains(document.activeElement))){ first.focus(); e.preventDefault(); }
+});
+document.addEventListener('click', e=>{
+  if(e.target.closest('[data-close]')) closeOverlay(e.target.closest('.overlay'));
+  if(e.target.closest('[data-open-privacy]')) openOverlay($('#privacy-overlay'));
+  if(e.target.closest('[data-open-cart]')) openCart();
+  if(e.target.closest('[data-close-cart]')) closeCart();
+  if(e.target.closest('[data-open-consult]')) openConsult();
+});
+
+async function copyText(text){
+  try{ await navigator.clipboard.writeText(text); return true; }
+  catch(e){ try{ const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); const ok=document.execCommand('copy'); document.body.removeChild(ta); return ok; }catch(e2){ return false; } }
+}
+
+/* ============ 상담/문의 ============ */
+function quoteLines(){
+  const groups={ newopen:'신규개원', homepage:'홈페이지', renewal:'홈페이지', mgmt:'관리', video:'영상', geo:'GEO' };
+  return CART.map(c=>`[${groups[c.cat]}] ${lineName(c)}${c.qty>1?' ×'+c.qty:''} — ${won(linePrice(c))}원${c.billing==='monthly'?'/월':''}`);
+}
+let quoteSnap = { lines:[], mo:0, once:0 }; // 상담 열 때 고정 (배경 카트 변경과 무관, FIX)
+function openConsult(){
+  closeCart();
+  const groups={newopen:'신규개원',homepage:'홈페이지',renewal:'홈페이지',mgmt:'관리',video:'영상',geo:'GEO'};
+  const {mo,once}=totals();
+  quoteSnap = { lines: quoteLines(), mo, once };
+  const list=$('#quote-list');
+  const lis = CART.map(c=>`<li><span>[${groups[c.cat]}] ${lineName(c)}${c.qty>1?' ×'+c.qty:''}</span><span>${won(linePrice(c))}원${c.billing==='monthly'?'/월':''}</span></li>`);
+  list.innerHTML = lis.length ? lis.join('') : '<li class="none">담긴 상품이 없습니다. 상담만 신청하셔도 됩니다.</li>';
+  $('#quote-mo').textContent=won(mo); $('#quote-once').textContent=won(once);
+  $('#consult-form-view').style.display=''; $('#consult-done').classList.remove('show');
+  $('#form-err').classList.remove('show');
+  $('#alt-send').classList.toggle('show', !CONFIG.SCRIPT_URL);
+  $('#alt-note').textContent = CONFIG.SCRIPT_URL ? '전송이 어려우면 아래 채널로 바로 보내실 수 있습니다.' : '신청 버튼을 누르면 내용이 자동 복사됩니다. 아래 채널로 보내주시면 접수됩니다.';
+  openOverlay($('#consult-overlay'));
+}
+function buildSummary(){
+  const L=[];
+  L.push('['+CONFIG.BRAND+' 문의·견적 신청]');
+  L.push('치과명: '+($('#f-clinic').value.trim()||'-'));
+  L.push('성함/직함: '+($('#f-name').value.trim()||'-'));
+  L.push('연락처: '+($('#f-phone').value.trim()||'-'));
+  const st=$('#f-stage').value; if(st) L.push('현재 상황: '+st);
+  const t=$('#f-time').value; if(t) L.push('통화 가능 시간대: '+t);
+  if(LEAD_SRC!=='direct') L.push('유입 경로: '+LEAD_SRC);
+  L.push(''); L.push('■ 선택 견적');
+  if(quoteSnap.lines.length) quoteSnap.lines.forEach(x=>L.push('- '+x)); else L.push('- (상품 미선택 · 상담 희망)');
+  L.push(`합계: 월 ${won(quoteSnap.mo)}원 / 일회성 ${won(quoteSnap.once)}원 (부가세 별도)`);
+  const m=$('#f-msg').value.trim(); if(m){ L.push(''); L.push('■ 문의: '+m); }
+  return L.join('\n');
+}
+function validate(){
+  const err=$('#form-err'); err.style.color='';
+  const clinic=$('#f-clinic').value.trim(), name=$('#f-name').value.trim(), phone=$('#f-phone').value.replace(/\D/g,'');
+  if(!clinic||!name||!phone){ err.textContent='치과명, 성함, 연락처를 입력해 주세요.'; err.classList.add('show'); return false; }
+  if(!/^0\d{8,10}$/.test(phone)){ err.textContent='연락처 형식을 확인해 주세요. (예: 010-0000-0000)'; err.classList.add('show'); return false; }
+  if(!$('#f-consent').checked){ err.textContent='개인정보 수집·이용에 동의해 주세요.'; err.classList.add('show'); return false; }
+  err.classList.remove('show'); return true;
+}
+function showDone(){
+  $('#consult-form-view').style.display='none'; $('#consult-done').classList.add('show');
+  if(CONFIG.KAKAO_URL){ const k=$('#done-kakao'); k.hidden=false; k.href=CONFIG.KAKAO_URL; }
+  // 공유 PC 대비: 전송 성공 후 개인정보 입력값·동의 초기화 (P6)
+  ['f-clinic','f-name','f-phone','f-msg'].forEach(id=>{ const el=$('#'+id); if(el) el.value=''; });
+  $('#f-time').value=''; $('#f-consent').checked=false;
+}
+
+$('#submit-btn').addEventListener('click', async ()=>{
+  if(!validate()) return;
+  const btn=$('#submit-btn');
+  track('submit_inquiry',{monthly:quoteSnap.mo, once:quoteSnap.once, src:LEAD_SRC});
+  const payload={ source:'mnm-suite-landing-v1', leadSrc:LEAD_SRC, stage:$('#f-stage').value||'선택 안 함',
+    clinic:$('#f-clinic').value.trim(), name:$('#f-name').value.trim(),
+    phone:$('#f-phone').value.trim(), prefTime:$('#f-time').value||'상관없음', message:$('#f-msg').value.trim(),
+    consent:true, consentAt:new Date().toISOString(),
+    items:quoteSnap.lines.join(' / ')||'상품 미선택', totalMonthly:won(quoteSnap.mo), totalOnce:won(quoteSnap.once), submittedAt:new Date().toLocaleString('ko-KR') };
+  if(CONFIG.SCRIPT_URL){
+    btn.disabled=true; btn.textContent='전송 중...';
+    const ctl=new AbortController(); const to=setTimeout(()=>ctl.abort(), 12000);
+    try{
+      // no-cors 응답은 opaque라 서버 성공을 단정할 수 없음 → 완료 화면은 '전송했습니다·확인 후 연락'으로 두고 대체채널 병기 (FIX-1)
+      await fetch(CONFIG.SCRIPT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload),signal:ctl.signal});
+      showDone();
+    }
+    catch(e){ const err=$('#form-err'); err.style.color=''; err.textContent='전송이 지연·실패했습니다. 아래 카카오톡·이메일로 보내주시면 바로 확인하겠습니다.'; err.classList.add('show'); $('#alt-send').classList.add('show'); }
+    finally{ clearTimeout(to); btn.disabled=false; btn.textContent='문의·견적 신청하기'; }
+  } else {
+    console.warn('[MNM] CONFIG.SCRIPT_URL 미설정 — 폼 전송이 안 됩니다. 배포 전 GAS 웹앱 URL을 넣어주세요.');
+    const copied=await copyText(buildSummary()); $('#alt-send').classList.add('show');
+    const err=$('#form-err'); err.textContent=copied?'신청 내용이 복사되었습니다. 아래 채널로 붙여넣어 보내주시면 접수됩니다.':'아래 채널 버튼으로 신청 내용을 보내주시면 접수됩니다.';
+    err.style.color='var(--accent)'; err.classList.add('show');
+  }
+});
+function needConsent(){ if(!$('#f-consent').checked){ toast('개인정보 수집·이용에 먼저 동의해 주세요.'); $('#f-consent').focus(); return true; } return false; }
+function bindAlt(){
+  const k=$('#alt-kakao');
+  if(CONFIG.KAKAO_URL){ k.hidden=false; k.addEventListener('click', async ()=>{ if(needConsent()) return; await copyText(buildSummary()); window.open(CONFIG.KAKAO_URL,'_blank','noopener'); }); }
+  $('#alt-mail').addEventListener('click', e=>{ e.preventDefault(); if(needConsent()) return; const subject='[문의·견적] '+($('#f-clinic').value.trim()||'치과명 미기재'); location.href='mailto:'+CONFIG.EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(buildSummary()); });
+  $('#alt-copy').addEventListener('click', async ()=>{ const ok=await copyText(buildSummary()); $('#alt-copy').textContent=ok?'복사되었습니다 ✓':'복사 실패 — 다시 시도'; setTimeout(()=>$('#alt-copy').textContent='견적·신청 내용 복사하기',1800); });
+}
+
+/* ============ 설정·초기화 ============ */
+function applyConfig(){
+  if(CONFIG.KAKAO_URL){ const k=$('#float-kakao'); k.hidden=false; k.href=CONFIG.KAKAO_URL; }
+  if(CONFIG.PHONE){ const t=$('#float-tel'); t.hidden=false; t.href='tel:'+CONFIG.PHONE.replace(/\D/g,''); }
+  const parts=[]; if(CONFIG.PHONE) parts.push('전화 '+CONFIG.PHONE); if(CONFIG.EMAIL) parts.push('이메일 '+CONFIG.EMAIL);
+  $('#foot-contact').textContent=parts.join(' · ');
+  if(CONFIG.EMAIL) $('#privacy-contact').textContent=CONFIG.BRAND+' ('+CONFIG.EMAIL+')';
+  $('#yy').textContent=new Date().getFullYear();
+  if(CONFIG.GA4_ID){
+    const gs=document.createElement('script'); gs.async=true; gs.src='https://www.googletagmanager.com/gtag/js?id='+CONFIG.GA4_ID;
+    document.head.appendChild(gs);
+    window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);};
+    gtag('js', new Date()); gtag('config', CONFIG.GA4_ID);
+  }
+}
+function initReveal(){
+  const io=new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }); },{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  $$('.rv').forEach(el=>io.observe(el));
+}
+/* 마우스 추적 카드 글로우 (rAF 스로틀, transform·opacity 외 레이아웃 비접촉) */
+let _glowRaf=null;
+document.addEventListener('pointermove', e=>{
+  const card = e.target.closest('.pcard,.prc,.hero-pkg');
+  if(!card || _glowRaf) return;
+  _glowRaf = requestAnimationFrame(()=>{ _glowRaf=null;
+    const r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', (e.clientX-r.left)+'px');
+    card.style.setProperty('--my', (e.clientY-r.top)+'px');
+  });
+});
+
+renderCatalog();
+syncUI();
+applyConfig();
+bindAlt();
+initReveal();
+</script>
+</body>
+</html>
